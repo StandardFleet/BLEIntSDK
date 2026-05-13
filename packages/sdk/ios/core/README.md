@@ -15,8 +15,33 @@ In order to your application to use bluetooth add _Privacy - Location Always Usa
 
 ## Installation
 
-2hire-BLEIntSDK is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile:
+### Swift Package Manager
+
+In Xcode, choose _File → Add Package Dependencies…_ and enter:
+
+```
+https://github.com/2hire/BLEIntSDK.git
+```
+
+Or add the dependency to your `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/2hire/BLEIntSDK.git", from: "0.1.8")
+],
+targets: [
+    .target(
+        name: "YourTarget",
+        dependencies: [
+            .product(name: "BLEIntSDK", package: "BLEIntSDK")
+        ]
+    )
+]
+```
+
+### CocoaPods
+
+2hire-BLEIntSDK is also available through [CocoaPods](https://cocoapods.org). Add the following line to your Podfile:
 
 ```ruby
 pod '2hire-BLEIntSDK'

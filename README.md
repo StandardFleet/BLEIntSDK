@@ -15,6 +15,8 @@ Extended documentation can be found [here](docs/README.md).
 | [2hire-BLEIntSDK](packages/sdk/ios/core)  | iOS      | [![version](https://badgen.net/cocoapods/v/2hire-BLEIntSDK)](https://cocoapods.org/pods/2hire-BLEIntSDK) | MIT     |
 | [BLEIntSDK-Android](packages/sdk/android) | Android  | [![version](https://jitpack.io/v/2hire/BLEIntSDK.svg)](https://jitpack.io/#2hire/BLEIntSDK)              | MIT     |
 
+The iOS SDK is also distributable via Swift Package Manager — add `https://github.com/2hire/BLEIntSDK.git` as a package dependency in Xcode.
+
 #### Cross-platform bridges
 
 | Package                                                              | Version                                                                                                                               | License |
